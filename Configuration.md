@@ -56,11 +56,13 @@ This is optional but allows you to log and expose statistics, usually message ra
     statistics:
       log: true
       rest: /stats
+      schedule: "0 * * * * *"
 
 | property | type | required | description |
 | :------- | :--: | :------: | :---------- |
 | log | boolean | no | If true then once a minute the statistics are logged to the docker log |
 | rest | string | no | If set then the path to expose within the microservices web server |
+| schedule | string | no | The schedule to update statistics, defaults to once per minute |
 
 # services
 This section allows you to define the url's the microservice will use to talk to each other, specifically darwind3 and ldb use these.
@@ -79,3 +81,31 @@ The url's should be up to but not including the first / of the relevant microser
 | timetable | URL | yes | URL of the darwintt service |
 | darwind3 | URL | yes | URL of the darwind3 service |
 | ldb | URL | yes | URL of the ldb service |
+
+# server
+This section configures the microservices own webserver. It's totally optional and unlikely you would want to change this.
+
+    server:
+      port: 8080
+      context: /path
+
+| property | type | required | description |
+| :------- | :--: | :------: | :---------- |
+| port | integer | no | The port to listen to, defaults to 80 |
+| context | string | no | Prefix to apply to all endpoints in this service. Defaults to "" |
+
+# database
+This section configures where the microservices store their data. It's totally optional and unlikely you would want to change this.
+
+    database:
+      path: /database
+      reference: dwref.db
+      timetable: dwtt.db
+      pushPort: dwd3.db
+
+| property | type | required | description |
+| :------- | :--: | :------: | :---------- |
+| path | string | no | The path to the database directory, defaults to "/database" which is defined as a volume within the image. |
+| reference | string | no | Database within path for darwinref - defaults to dwref.db |
+| timetable | string | no | Database within path for darwintt - defaults to dwtt.db |
+| pushPort | string | no | Database within path for darwind3 - defaults to dwd3.db |
