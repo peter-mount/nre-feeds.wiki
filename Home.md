@@ -28,6 +28,6 @@ The docker images for each microservice are listed below:
 
 The builds are available for both AMD64 and ARM64v8 processors with optionally ARM32v7 if requested.
 
-| Version | Status | Jenkins Build |
-| :-----: | :----: | :-----------: |
-| latest  | ![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/nre-feeds/master) | [master](http://jenkins.area51.onl/job/UKRail/nre-feeds/master) |
+| Version | Status | Jenkins Build | Blue Ocean |
+| :-----: | :----: | :-----------: | :--------: |
+| latest  | ![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/nre-feeds/master) | [master](http://jenkins.area51.onl/job/UKRail/nre-feeds/master) | [master](https://jenkins.area51.onl/blue/organizations/jenkins/UKRail%2Fnre-feeds/activity?branch=master) |
