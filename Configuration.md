@@ -35,3 +35,47 @@ This defines the connection to RabbitMQ, used by the darwind3 and ldb microservi
 | url | string | yes | The connection string to connect to your RabbitMQ server |
 | connectionName | string | no | Label's the connection within RabbitMQ's management plugin |
 
+# d3
+
+This configures the darwind3 microservice.
+
+    d3:
+      resolveSchedules: true
+      queueName: my.d3
+      routingKey: nre.push
+
+| property | type | required | description |
+| :------- | :--: | :------: | :---------- |
+| resovleSchedules | boolean | no | If true then if the service receives an update for an unknown schedule it will attempt to resolve it from the darwintt service |
+| queueName | string | yes | The name of the queue to create for receiving messages from NRE |
+| routingKey | string | yes | The routingKey to bind to the queue. This should be the routingKey for the raw messages from NRE |
+
+# statistics
+This is optional but allows you to log and expose statistics, usually message rates, being processed by the services.
+
+    statistics:
+      log: true
+      rest: /stats
+
+| property | type | required | description |
+| :------- | :--: | :------: | :---------- |
+| log | boolean | no | If true then once a minute the statistics are logged to the docker log |
+| rest | string | no | If set then the path to expose within the microservices web server |
+
+# services
+This section allows you to define the url's the microservice will use to talk to each other, specifically darwind3 and ldb use these.
+
+The url's should be up to but not including the first / of the relevant microservice. The scheme and hostname defined here should be that of the public endpoint (see Traefik) so that the request's are routed to the correct instance.
+
+    services:
+      reference: https://ref.example.com
+      timetable: https://timetable.example.com
+      darwind3: https://d3.example.com
+      ldb: https://ldb.example.com
+
+| property | type | required | description |
+| :------- | :--: | :------: | :---------- |
+| reference | URL | yes | Url of the darwinref service |
+| timetable | URL | yes | URL of the darwintt service |
+| darwind3 | URL | yes | URL of the darwind3 service |
+| ldb | URL | yes | URL of the ldb service |
