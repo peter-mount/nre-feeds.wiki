@@ -11,7 +11,7 @@ The examples below expect the following:
 
 These examples also presume you are using traefik. If you are not then don't use the lines containing _-l traefik_ in them.
 
-If you are, then the Host: rule should match the hostname in the services section of config.yaml
+If you are, then the Host: rule should match the hostname in the services section of config.yaml and the traefik.port should match that in the server section if you have changed it.
 
 # darwinref
 
