@@ -30,4 +30,4 @@ The builds are available for both AMD64 and ARM64v8 processors with optionally A
 
 | Version | Status | Jenkins Build | Blue Ocean |
 | :-----: | :----: | :-----------: | :--------: |
-| latest  | ![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/nre-feeds/master) | [master](http://jenkins.area51.onl/job/UKRail/nre-feeds/master) | [master](https://jenkins.area51.onl/blue/organizations/jenkins/UKRail%2Fnre-feeds/activity?branch=master) |
+| latest  | ![Build Status](https://jenkins.area51.onl/buildStatus/icon?job=UKRail/nre-feeds/master) | [master](https://jenkins.area51.onl/job/UKRail/job/nre-feeds/job/master/) | [master](https://jenkins.area51.onl/blue/organizations/jenkins/UKRail%2Fnre-feeds/activity?branch=master) |
