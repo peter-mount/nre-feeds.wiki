@@ -18,7 +18,7 @@ The project is split currently into 4 individual microservices, each in it's own
 The docker images for each microservice are listed below:
 
 | Microservice | Latest image | Stable Image |
-| :----------: | :----------: | :----------: |
+| -----------: | :----------- | :----------: |
 | darwinref | area51/nre-feeds:darwinref-latest | n/a |
 | darwintt | area51/nre-feeds:darwintt-latest | n/a |
 | darwind3 | area51/nre-feeds:darwind3-latest | n/a |
