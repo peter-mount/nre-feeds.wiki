@@ -13,18 +13,21 @@ The project is split currently into 4 individual microservices, each in it's own
 * darwind3 handles the real time feed which includes currently running trains and forecasts of their arrival times & delays.
 * ldb provides a departure board service allowing the current status to be shown per station.
 
+## Images
+
+The docker images for each microservice are listed below:
+
+| Microservice | Latest image | Stable Image |
+| :----------: | :----------: | :----------: |
+| darwinref | area51/nre-feeds:darwinref-latest | n/a |
+| darwintt | area51/nre-feeds:darwintt-latest | n/a |
+| darwind3 | area51/nre-feeds:darwind3-latest | n/a |
+| ldb | area51/nre-feeds:ldb-latest | n/a |
+
 ## Build Status
 
 The builds are available for both AMD64 and ARM64v8 processors with optionally ARM32v7 if requested.
 
-### latest
-This is the current build status of the latest (master branch) images.
-
-The format for these images is **area51/nre-feeds:{microservice}-{arch}-latest**, e.g. area51/nre-feeds:darwinref-amd64-latest
-
-| Microservice | amd64 | arm64v8 |
-| :----------: | ----- | ------- |
-| darwinref | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwinref)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwinref) | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwinref)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwinref)
-| darwintt | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwintt)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwintt) | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwintt)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwintt)
-| darwind3 | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwind3)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=darwind3) | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwind3)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=darwind3)
-| ldb | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=ldb)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=amd64,label=Dev_AMD64_Amsterdam,microservice=ldb) | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=ldb)](http://jenkins.area51.onl/job/UKRail/NRE-Feeds/arch=arm64v8,label=Dev_AMD64_Amsterdam,microservice=ldb)
+| Version | Status | Jenkins Build |
+| :-----: | :----: | :-----------: |
+| latest  | ![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=UKRail/nre-feeds/master) | [master](http://jenkins.area51.onl/job/UKRail/nre-feeds/master) |
